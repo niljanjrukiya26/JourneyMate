@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden">
+    <div class="w-screen bg-gray-300 py-10 px-36 gap-10 flex flex-col">
+      <div class="box h-28 bg-white w-full"></div>
+      <div class="box h-28 bg-white w-full"></div>
+      <div class="box h-28 bg-white w-full"></div>
+      <div class="box h-28 bg-white w-full"></div>
+      <div class="box h-28 bg-white w-full"></div>
+      <div class="box h-28 bg-white w-full"></div>
+      <div class="box h-28 bg-white w-full"></div>
+    </div>
+  </body>
+  <script>
+    document.querySelectorAll(".box").forEach((box) => {
+      box.addEventListener("click", () => {
+        if (box.classList.contains("h-28")) {
+          box.classList.remove("h-28");
+          box.classList.add("h-content");
+        } else {
+          box.classList.remove("h-content");
+          box.classList.add("h-28");
+        }
+      });
+    });
+  </script>
+</html>
